@@ -1,4 +1,0 @@
-# Notes
-
-- This tool is not a complete website. It is a single permalink, meant to be added to a website under its own directory.
-- This project was forked from an earlier project called Redirect Link Template.

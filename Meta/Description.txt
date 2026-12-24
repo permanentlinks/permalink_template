@@ -1,3 +1,0 @@
-# Description
-
-Ritchey Permalink SCMS is a static CMS for storing a permalink, and redirecting visitors to the destination. The user just needs to edit the Content Files, and Configuration Files, which are in Javascript wrappers.
